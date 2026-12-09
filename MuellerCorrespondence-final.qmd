@@ -1,0 +1,246 @@
+---
+title: "Cohesive Messages or Persuasive Demands? Reassessing the Evidence on Crowd Cohesion and Protest Outcomes"
+author:
+    - 'Mia Felt^[Northwestern University.]'
+date: today
+date-format: long
+abstract: >-
+    \singlespacing
+    Mueller (2024) argues that cohesive crowds secure concessions more readily because their demands are easier to understand. Their apparent advantage may also reflect the appeal of those demands. I reproduce her principal observational and experimental estimates. All six observational models exhibit quasi-complete separation. Bias reduction attenuates the logit coefficients for cohesion but leaves its average marginal effects largely intact. Omitting promised concessions, a potential outcome of mobilization, from the bias-reduced models reduces these marginal effects by 37–53%; all remain positive, but their approximate 95% Wald confidence intervals include zero. The South African survey experiment varies semantic cohesion and policy content together; its funding and recall outcomes do not identify comprehension as the mechanism. Disaggregating responses yields issue-adjusted treatment contrasts of 5.1 percentage points for willingness to fund concessions and −3.4 for overall endorsement. Their difference remains statistically significant after Holm adjustment ($p=0.021$).
+format:
+    pdf:
+        documentclass: article
+        top-level-division: section
+        number-depth: 2
+fontsize: 12pt
+number-sections: true
+urlcolor: blue
+bibliography: references-reviewed.bib
+geometry:
+    - left=1in
+    - right=1in
+    - top=1in
+    - bottom=1in
+header-includes:
+    - \usepackage{setspace}
+    - \doublespacing
+    - \usepackage{float}
+    - \usepackage{flafter}
+    - \usepackage[section]{placeins}
+    - \raggedbottom
+---
+
+```{r setup, include=FALSE}
+library(knitr)
+opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, out.width = "100%")
+source("analysis.R", local = TRUE)
+```
+
+\newpage
+
+# Introduction
+
+Agreement among protesters does not guarantee agreement with protesters. Protest organizers must often reconcile competing priorities while pressing decision-makers for concessions. A common agenda may make a crowd's demands easier to understand, but the prospects for concessions may also depend on what protesters unite around. What explains the apparent advantage of cohesive crowds: the comprehensibility of their messages, the appeal of their demands, or both?
+
+In “Crowd Cohesion and Protest Outcomes,” Mueller [-@Mueller2024] supplements strategic explanations of protest success with a cognitive one. Defining crowd cohesion as agreement on a common goal, she argues that cohesion facilitates concessions by making protesters' demands more comprehensible and thus more persuasive. Using Word2Vec to measure semantic cohesion in protesters' self-reported motivations across 97 protests, she finds a positive association between cohesion and concessions. A randomized survey experiment in South Africa yields a positive estimated effect on stated willingness to fund concessions but no detectable effect on issue recall, which Mueller uses as an indicator of legibility. She interprets these findings as evidence that cohesion facilitates persuasion through comprehension rather than legibility and illustrates her theory through case studies of two British protests.
+
+I reproduce Mueller's principal observational and experimental estimates (her Figures 1 and 4) and investigate four questions that successful replication alone cannot resolve. First, I diagnose separation in the observational regressions and examine whether the average marginal effects (AMEs) survive bias-reduced estimation. Second, I assess their sensitivity to conditioning on promised concessions, which may themselves be outcomes of mobilization. Third, I evaluate whether the experimental treatment isolates semantic cohesion from policy content and whether the results identify comprehension as the mechanism. Finally, I disaggregate the survey responses to test whether the treatment contrasts for endorsement and willingness to fund concessions differ.
+
+The principal estimates replicate. Although all six observational models exhibit quasi-complete separation, bias reduction substantially attenuates the logit coefficients for cohesion but leaves the AMEs largely intact. Omitting promised concessions from the bias-reduced models reduces the AMEs by 37–53%; all six point estimates remain positive, but their approximate 95% Wald confidence intervals include zero. In the experiment, semantic cohesion and policy content vary together, and the funding and recall results do not identify comprehension as the mechanism. The issue-adjusted funding contrast exceeds the endorsement contrast by 8.5 percentage points, a difference that remains statistically significant after Holm adjustment. The experiment tells us more about which messages persuade than about why they persuade.
+
+# Background, Data, and Research Design
+
+## Crowd Cohesion and Protest Success
+
+At the 2017 Women's March in Washington, D.C., survey respondents cited motivations ranging from women's rights (53%) to environmental concerns (22.5%) and social welfare (21.7%) [@Mueller2024, p. 42]. Mueller asks whether this diversity comes at a political cost. Borrowing from the literature on party cohesion, she defines cohesion as agreement on a goal rather than social bonding or group attachment. She restricts her analysis of protest success to concessions corresponding to protesters' nominal demands. Research on cohesion in enduring political organizations may not generalize to crowds [@Mueller2024, pp. 43–44].
+
+Much of the literature on protest outcomes asks whether decision-makers are willing and able to grant concessions. Mueller asks whether they know what concessions protesters want. She treats protests as texts whose signs, slogans, and other semiotic cues communicate demands. She distinguishes *legibility*, a concept familiar from the literature on state capacity, from *comprehensibility*: perceiving information is not the same as extracting meaning from it [@Mueller2024, pp. 43–45].
+
+According to the elaboration likelihood model of persuasion, recipients may scrutinize an argument (the central route) or rely on heuristics (the peripheral route). In the low-information environments that protests often present, Mueller expects decision-makers to rely on such shortcuts. Semantic overlap eases interpretation; “cohesion gaps” require contextual knowledge that recipients may not possess. Cohesion, she hypothesizes, improves the prospects for concessions by making demands easier to comprehend and thus more persuasive [@Mueller2024, pp. 45–46].
+
+## Cross-National Observational Analysis
+
+A movement's official demands can conceal disagreement among its participants. Mueller instead draws on Caught in the Act of Protest: Contextualizing Contestation (CCC), which recruited protesters on site and distributed mail-in questionnaires. Her sample comprises 18,829 respondents from 97 protests in nine European countries and Mexico between 2009 and 2014. A designated member of each survey team selected respondents at predetermined intervals, limiting enumerators' discretion. Response rates were typically around 30%; CCC researchers concluded that refusal bias was not unusually severe. The question underlying Mueller's cohesion measure asks why respondents participated in the protest [@Mueller2024, pp. 46–47].
+
+Protesters need not use the same words to express similar motivations. Word2Vec learns vector representations of words from their contexts. Each protest's responses constitute a corpus, and each response a document. CCC researchers translated non-English responses, and Mueller corrected typographical errors. Using the Tool for Automatic Analysis of Cohesion (TAACO), she computes cohesion scores based on cosine similarity between documents represented as vectors. The replication code normalizes these scores to range from zero to one [@Mueller2024, pp. 47–48]. My replication begins with the supplied protest-level cohesion scores rather than the underlying survey responses. I use the Word2Vec measure reported in the main article rather than the alternative Latent Semantic Analysis (LSA) measure in Appendix A.
+
+Mueller measures cohesion from protesters' reported motivations but assesses success against demands reported in the media. Two research assistants independently coded each protest's principal demands, target, and the target's response over the following three years, resolving discrepancies with Mueller. This was the longest follow-up period with adequate news coverage for even the most recent protests. The dependent variable equals one if the target grants a concession consistent with the nominal demands within that period, and zero otherwise [@Mueller2024, p. 48]. Only 20 of the 97 protests (20.6%) secured concessions.
+
+The unit of analysis is the protest, not the survey respondent. Mueller estimates six logistic regressions, successively adding controls. All include country fixed effects (country indicators) and an indicator of whether the target publicly promised a concession. Country indicators allow baseline concession probabilities to differ across countries; Mueller includes promises because reneging on a commitment can carry reputational costs. Drawing on prior research, she adds crowd size (four categories) and binary indicators of protester violence and international attention. Logged GDP per capita proxies for financial capacity to concede; V-Dem's Electoral Democracy Index captures the extent to which incumbents face democratic constraints [@Mueller2024, p. 48].
+
+The general specification is
+
+$$
+\log\left(\frac{p_i}{1-p_i}\right)=\alpha+\beta C_i+\mathbf X_i^\top\boldsymbol\gamma+\delta_{c(i)},
+$$
+
+where $p_i$ is the probability that protest $i$ secures a concession, $C_i$ its normalized cohesion score, $\mathbf X_i$ the covariates in a given specification, and $\delta_{c(i)}$ the country fixed effect. Mueller reports average marginal effects (AMEs) rather than log-odds coefficients. The AME of cohesion is the average slope of the predicted probability with respect to cohesion, evaluated at each observation's covariate values [@Mueller2024, pp. 48–49]:
+
+$$
+\widehat{AME}=\frac{1}{n}\sum_{i=1}^n\hat\beta\,\hat p_i(1-\hat p_i).
+$$
+
+## South African Survey Experiment
+
+The conditions that foster crowd cohesion may also favor concessions. Governments that permit activists to organize freely, for instance, may also be more receptive to their demands. To investigate the causal relationship and its proposed mechanism, Mueller conducted a preregistered survey experiment in South Africa in early 2021. She recruited an online panel selected to approximate the population in age, gender, race, and geography. Mueller recruits citizens rather than policymakers on ethical grounds and on the assumption that comprehension operates similarly among elites and nonelites. Protesters also seek to persuade bystanders [@Mueller2024, pp. 49–51].
+
+The $3\times2$ factorial design crosses three issues—jobs, education, and the environment—with two message conditions, cohesive and diverse. Including three issues reduces the risk that the findings are peculiar to any one of them. Respondents were randomly assigned to an issue with probability $1/3$ and to a message condition within that issue with probability $1/2$. The vignettes depict protest signs, with slogans adapted from actual South African protests where possible. Cohesion scores range from 0.68 to 0.79 in the cohesive conditions and from 0.42 to 0.53 in the diverse conditions, respectively above and below the observational mean. Mueller intends to vary the phrasing of demands, not their substance [@Mueller2024, pp. 50–51].
+
+Respondents were asked to imagine voting in a referendum: “To grant the protesters' demands, how much (if at all) would you vote to increase taxes on families like yours?”^[Question wording from the survey instrument in Mueller's replication materials.] They could oppose the demands, endorse them without approving a tax increase, approve a 1% increase, or approve an increase exceeding 1%. Mueller codes the first two responses as zero and the latter two as one. Mueller thus sets a higher bar for persuasion than mere endorsement: respondents must express willingness to bear some of the costs of granting concessions. After demographic questions, respondents were asked to identify the protest's main issue from three options. Mueller codes correct answers as one and incorrect answers as zero, using recall as an indicator of legibility. Comprehension itself is not independently measured [@Mueller2024, pp. 49–51].
+
+Mueller estimates separate logistic regressions for both outcomes, with and without demographic controls. The adjusted models include age, a male indicator, categorical race indicators, educational attainment, and income. The models pool the issues without issue fixed effects [@Mueller2024, p. 52]. The adjusted funding and recall regressions use 1,051 and 1,049 observations, respectively. I reproduce the estimates in her Figures 1 and 4, then assess their robustness to alternative estimators and specifications and the inferences they support about persuasion.
+
+# Replication
+
+## Observational Results
+
+@fig-replication-observational reproduces the observational results in Mueller's Figure 1 [@Mueller2024, p. 49]. The six AMEs match her replication log to three decimal places; confidence interval endpoints in Models 5 and 6 differ by less than 0.001 for reasons that are unclear. These discrepancies do not change the reported conclusions. Adding international attention reduces the sample from 97 to 96 protests, excluding a 2010 anti-abortion demonstration in Spain for which the variable is missing.
+
+The AMEs range from 0.437 to 0.521, and all corresponding nominal 95% Wald confidence intervals exclude zero. The fully specified model yields an AME of 0.474 (95% CI: [0.071, 0.877]). A first-order approximation implies that increasing normalized cohesion by 0.1 corresponds to an average increase of 4.7 percentage points in the predicted probability of a concession.
+
+The estimation warnings replicate, too. In Models 2–6, R returns the warning `glm.fit: fitted probabilities numerically 0 or 1 occurred`. Such warnings can indicate separation, in which case the likelihood has no finite maximizer. I investigate separation in Section 4.1.
+
+```{r}
+#| label: fig-replication-observational
+#| fig-cap: "Average marginal effects of crowd cohesion on the probability of a concession. Replication of Figure 1 in Mueller (2024). Bars represent approximate 95% Wald confidence intervals. All models include country fixed effects."
+#| fig-width: 6.5
+#| fig-height: 3.4
+#| fig-pos: 'htbp'
+figure1
+```
+
+\FloatBarrier
+
+## Experimental Results
+
+I recover both treatment coefficients and standard errors to the six decimal places in Mueller's replication log (see @fig-replication-experimental). Although footnote 10 omits gender from the list of controls, the replication code includes a male indicator, which I retain [@Mueller2024, p. 52].
+
+The funding logit coefficient is 0.379 (95% CI: [0.062, 0.696]). Conditional on demographic covariates, the estimated odds of approving the hypothetical tax increase are 46% higher in the cohesive than in the diverse condition. For issue recall, the estimate is near zero and its confidence interval includes zero (0.037; 95% CI: [−0.250, 0.324]). Mueller interprets this pattern as evidence that persuasion operates through comprehension rather than legibility [@Mueller2024, p. 52]. Respondents might instead find the demands more appealing, whether or not they understand them better.
+
+```{r}
+#| label: fig-replication-experimental
+#| fig-cap: "Estimated effects of the cohesive-message treatment on willingness to fund concessions and issue recall, conditional on demographic covariates. Replication of Figure 4 in Mueller (2024). Bars represent approximate 95% Wald confidence intervals."
+#| fig-width: 6.5
+#| fig-height: 3.0
+#| fig-pos: 'htbp'
+figure4 +
+  ggplot2::labs(y = "Treatment Effect (Log Odds)") +
+  ggplot2::scale_x_discrete(labels = c("Voted for Tax Increase" = "Would Approve Tax Increase",
+                                       "Remembered Demands" = "Correct Issue Recall"))
+```
+
+\FloatBarrier
+
+# Extension and Discussion
+
+## Separation and Bias-Reduced Estimation
+
+Stability across specifications offers limited reassurance if the specifications share an estimation problem. Mueller's fully specified model contains 19 parameters; of the 96 protests entering the model, only 20 secured concessions. None of the 11 Swedish protests or the two Polish protests secured concessions, nor did any of the five protests in the largest crowd-size category. The country indicators suffice to establish separation in all six models.
+
+A linear programming diagnostic finds a separating direction in every specification but no direction that strictly separates all successes from failures. The separation is therefore quasi-complete. Consider the Sweden indicator: letting its coefficient approach negative infinity, with other coefficients fixed, drives fitted probabilities in Sweden toward zero without affecting those elsewhere. The likelihood increases along this direction and has no finite maximizer. An algorithm may nevertheless return finite coefficients and standard errors [@HeinzeSchemper2002]. In the baseline model, R returns a Sweden coefficient of approximately −18 and a standard error exceeding 1,700—all without a warning.
+
+I reestimate all six models using Firth's mean bias-reduction procedure, implemented in the R package `brglm2`.^[I use `brglm2::brglmFit` with `type = "AS_mean"`.] Firth [-@Firth1993] modifies maximum likelihood estimation to remove the leading term in the estimator's asymptotic bias. In logistic regression, this adjustment also yields finite estimates under separation when the design matrix has full column rank [@KosmidisFirth2021], as all six do here. I retain Mueller's covariates and estimation samples, varying only the estimator.
+
+Relative to the coefficients returned by `glm()`, bias reduction attenuates the cohesion coefficient in every specification. In the fully specified model, the coefficient falls from 5.935 to 3.752 (37%); the AME falls from 0.474 to 0.456 (4%; 95% CI: [0.020, 0.893]). No AME changes by more than 0.027, and all six approximate 95% Wald intervals still exclude zero (see @fig-extension-observational).
+
+Why do the AMEs change so little? The logistic probability curve flattens as predicted probabilities approach zero or one, so a large logit coefficient need not imply a large marginal effect. The AME is the product of the estimated cohesion coefficient and the sample mean of $\hat p_i(1-\hat p_i)$. The latter increases under bias reduction in all six specifications, from 0.080 to 0.122 in the fully specified model. This 52% increase largely offsets the attenuation of the cohesion coefficient. Mueller's positive AMEs survive bias reduction, although finite estimates do not guarantee adequate coverage of Wald confidence intervals in so small a sample.
+
+## Conditioning on Promised Concessions
+
+A variable can be an excellent predictor of an outcome without being an appropriate control. Targets delivered concessions in 12 of the 20 cases with a recorded promise (60%), compared with eight of the 77 without one (10.4%). All six observational models condition on promises.
+
+Mueller distinguishes “dialogic responsiveness”—a verbal commitment—from concrete concessions [@Mueller2024, p. 48]. Yet winning a promise may be a step toward winning a concession. If cohesion helps protesters secure promises that facilitate subsequent concessions, conditioning on promises blocks a pathway through which cohesion may operate. It may also induce collider bias if crowd cohesion and a target's underlying propensity to concede both influence whether it makes a promise [@ElwertWinship2014; @MontgomeryNyhanTorres2018].
+
+Although Mueller dates the controls to the protest year, neither the dataset nor the codebook establishes whether promises preceded or followed demonstrations. A prior promise might be a confounder if it influences both the cohesion of those who mobilize and the likelihood of an eventual concession. The available data do not establish whether conditioning on promises reduces or introduces bias.
+
+I reestimate all six bias-reduced models without the promise indicator, retaining the same observations and remaining covariates. Omitting promises attenuates the AMEs by 37–53% (see @fig-extension-observational). In the fully specified model, the AME falls from 0.456 to 0.285 (95% CI: [−0.196, 0.766]). All six point estimates remain positive, but their approximate 95% Wald confidence intervals include zero.
+
+The smaller AMEs do not establish upward bias in the original estimates. Because the models condition on different sets of covariates and logistic marginal effects depend on fitted probabilities, the difference between their AMEs does not identify an indirect effect through promises. Neither specification necessarily identifies the total effect of cohesion. Stability across Mueller's specifications obscures their sensitivity to a control common to all six.
+
+```{r}
+#| label: fig-extension-observational
+#| fig-cap: "Sensitivity of estimated crowd-cohesion AMEs to alternative estimators and specifications. Bars represent approximate 95% Wald confidence intervals. Baseline models include cohesion and country fixed effects; the original and bias-reduced logit series also include promised concessions. Subsequent rows add the indicated controls cumulatively."
+#| fig-width: 6.5
+#| fig-height: 3.8
+#| fig-pos: 'htbp'
+extension1
+```
+
+\FloatBarrier
+
+## Semantic Cohesion and Substantive Policy Content
+
+Protesters may agree on what is wrong without agreeing on what should be done. Mueller intends the message manipulation to vary how protesters express their demands, not what they demand. The slogans in her Table 3 vary in both respects [@Mueller2024, p. 51].
+
+In the jobs vignette, both conditions include the sign “We demand jobs!” The cohesive condition calls for an end to layoffs; the diverse condition calls for higher wages. A voter might understand both demands perfectly well and support only one. The diverse environmental vignette introduces opposition to rhino poaching alongside demands for climate action. In the education vignette, the diverse condition replaces calls for education funding and university reform with demands for decolonized learning and justice for support staff [@Mueller2024, p. 51].
+
+Substantive disagreement can itself constitute a lack of cohesion under Mueller's definition [@Mueller2024, pp. 43–44]. What her manipulation does not isolate is the effect of semantic similarity apart from the content of the demands. By contrast, in Mueller's account of Kaakinen et al.'s experiment, researchers vary the cohesion of an argument for Finnish NATO membership by relocating topic sentences without otherwise altering the text [@Mueller2024, p. 45].
+
+Understanding what protesters want is not the same as being willing to pay for it. Willingness to fund concessions may depend on their perceived merits, costs, and beneficiaries as well as on comprehension. Random assignment balances pretreatment characteristics in expectation; it does not disentangle treatment attributes that vary together [@DafoeZhangCaughey2018]. The randomized contrast is between particular message sets, not between levels of semantic cohesion holding policy content fixed.
+
+The recall result does not resolve this ambiguity. Within each issue, both conditions share a slogan that cues the correct recall answer. Respondents need not distinguish wage increases from layoff prevention to identify unemployment as the main issue. Improved comprehension and greater policy appeal could both produce a funding effect without a detectable recall effect. Mueller does not measure comprehension independently of persuasion, and random assignment to the message conditions alone cannot establish whether comprehension accounts for the difference in willingness to fund concessions [@ImaiTingleyYamamoto2013].
+
+## Endorsement versus Willingness to Fund Concessions
+
+A voter can endorse a demand and still vote against funding it. In Mueller's binary coding, both opposition and endorsement without funding receive a zero. To investigate broader support, I code endorsement as one for respondents who support the demands without funding them or approve either tax increase, and zero for those who explicitly oppose the demands.
+
+@fig-response-distribution displays responses among the 1,087 respondents with recorded assignments and observed referendum outcomes.^[Among those with recorded assignments, referendum responses are missing for six of 561 in the diverse condition (1.1%) and 15 of 547 in the cohesive condition (2.7%). Random assignment does not guarantee unbiased comparisons among respondents with observed outcomes.] Willingness to fund concessions is higher in the cohesive condition (21.4% versus 16.4%); overall endorsement is lower (80.3% versus 84.0%). Endorsement without funding accounts for 58.8% of responses in the cohesive condition versus 67.6% in the diverse condition.
+
+I retain Mueller's funding and recall outcomes and construct four additional binary outcomes: overall endorsement, endorsement without funding, approval of exactly a 1% tax increase, and approval of a larger increase. I estimate linear probability models with issue fixed effects, reflecting random assignment within issues, and use HC1 heteroskedasticity-robust standard errors for inference. These models place the estimates on a common probability scale and preserve the algebraic relationships between nested outcomes. Unlike Mueller's adjusted logit regressions, they condition on issue rather than demographic covariates. The five referendum models use 1,087 observations; the recall model uses 1,049. Following Mueller's coding, I recover issue from the issue-specific referendum response fields, so respondents lacking a coded issue are excluded from the recall analysis even if they answered the recall question.
+
+```{r}
+#| label: fig-response-distribution
+#| fig-cap: "Observed referendum response distributions by treatment assignment. Diverse: n = 555; cohesive: n = 532."
+#| fig-width: 6.5
+#| fig-height: 3.0
+#| fig-pos: 'htbp'
+extension2 + ggplot2::scale_x_discrete(limits = rev, labels = c(
+  "Oppose demands" = "Oppose demands",
+  "Support without funding" = "Endorse without funding",
+  "Approve 1% tax increase" = "Approve exactly 1%",
+  "Approve greater than 1%" = "Approve more than 1%"))
+```
+
+The issue-adjusted funding coefficient is 5.1 percentage points (95% CI: [0.5, 9.8]; see @fig-extension-experimental). Because the referendum regressions share observations and regressors and OLS is linear in the dependent variable, the funding coefficient equals the sum of the two tax-increase coefficients (4.6 and 0.5 percentage points). Approval of exactly a 1% increase accounts for approximately 90% of the estimated funding contrast. The overall endorsement estimate is negative but imprecise (−3.4 percentage points; 95% CI: [−7.9, 1.1]). Since endorsement comprises support with and without funding, the coefficient for endorsement without funding directly estimates the difference between the endorsement and funding contrasts (−8.5 percentage points; 95% CI: [−14.2, −2.8]).
+
+Because this exploratory analysis tests six outcomes, I apply Holm's procedure to control the familywise error rate—the probability of falsely rejecting at least one true null hypothesis. The reported confidence intervals are unadjusted for multiple testing. Neither the funding nor the overall endorsement contrast is statistically significant after adjustment, but the difference between them is (Holm-adjusted $p=0.021$).^[This adjustment concerns the six tests in this extension, not Mueller's original funding hypothesis in isolation.] The response distributions do not identify individual transitions between categories. Winning agreement and persuading people to pay for concessions are distinct political challenges.
+
+```{r}
+#| label: fig-extension-experimental
+#| fig-cap: "Issue-adjusted treatment contrasts on alternative measures of support and recall. Bars represent approximate 95% confidence intervals based on HC1 standard errors, without adjustment for multiple testing."
+#| fig-width: 6.5
+#| fig-height: 3.4
+#| fig-pos: 'htbp'
+extension3 + ggplot2::scale_y_discrete(labels = c(
+  "Willingness to Fund" = "Willingness to Fund",
+  "Any Endorsement" = "Overall Endorsement",
+  "Support without Funding" = "Endorsement without Funding",
+  "Approve Exactly 1%" = "Approve Exactly 1%",
+  "Approve Greater than 1%" = "Approve More than 1%",
+  "Correct Recall" = "Correct Issue Recall"))
+```
+
+\FloatBarrier
+
+## Implications for Future Research
+
+Researchers could vary linguistic cohesion while holding policy content fixed. Within each protest issue, respondents would be randomly assigned to slogan sets conveying the same demands with different degrees of semantic similarity. Mueller's Word2Vec-based measure could assess the manipulation, alongside pretests of substantive equivalence. Using several issues and alternative slogan sets would reduce reliance on any particular stimulus.
+
+The experiment should measure comprehension, endorsement, and willingness to fund separately. Alongside Mueller's issue-recall question, respondents could explain the demands in their own words, with responses scored against a prespecified rubric by coders blind to assignment. Separate questions could assess support for the demands and respondents' willingness to bear the costs of granting them. Such a design would help determine whether semantic cohesion improves comprehension and whether its persuasive advantages extend beyond willingness to fund concessions.
+
+Public commitments deserve attention as potential outcomes of protest, not merely as predictors of concessions. Recording when protesters organize and articulate demands, when targets make commitments, and when concessions are delivered would help establish the sequence. Temporal ordering cannot establish causality, but it would inform whether promises are plausible intermediate outcomes. Researchers could then investigate whether cohesion predicts public commitments as well as delivered concessions.
+
+# Conclusion
+
+Mueller's principal quantitative estimates replicate. Bias reduction leaves the observational AMEs largely intact despite separation, but they are considerably more sensitive to conditioning on promised concessions, whose causal role remains uncertain. The survey experiment varies substantive demands alongside semantic cohesion, and its results do not identify comprehension as the mechanism. The disaggregated analysis provides evidence that the treatment contrasts for endorsement and willingness to fund concessions differ, even after Holm adjustment.
+
+What protesters agree upon may matter for their success independently of how well they communicate that agreement. Experiments holding policy content fixed could help distinguish the cognitive advantages of cohesive messages from the appeal of the demands themselves. Mueller directs attention to a question that strategic accounts of protest success can overlook: whether decision-makers understand what protesters want. Knowing what protesters want is not the same as being persuaded to give it to them.
+
+# Supplementary Material
+
+The data and code required to reproduce the analyses and figures in this correspondence are available at <https://github.com/miafelt/mueller-correspondence/>. Mueller's original replication materials are available through the AJPS Dataverse at <https://doi.org/10.7910/DVN/10VFQX>.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
