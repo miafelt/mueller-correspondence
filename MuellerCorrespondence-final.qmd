@@ -1,5 +1,5 @@
 ---
-title: "Cohesive Messages or Persuasive Demands? Reassessing the Evidence on Crowd Cohesion and Protest Outcomes"
+title: "Correspondence: Cohesive Messages or Persuasive Demands? Reassessing the Evidence on Crowd Cohesion and Protest Outcomes"
 author:
     - 'Mia Felt^[Northwestern University.]'
 date: today
