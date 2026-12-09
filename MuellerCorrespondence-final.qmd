@@ -238,7 +238,7 @@ What protesters agree upon may matter for their success independently of how wel
 
 # Supplementary Material
 
-The data and code required to reproduce the analyses and figures in this correspondence are available at <YOUR-ACTUAL-REPOSITORY-URL>. Mueller's original replication materials are available through the AJPS Dataverse at <https://doi.org/10.7910/DVN/10VFQX>.
+The data and code required to reproduce the analyses and figures in this correspondence are available at <https://github.com/miafelt/mueller-correspondence/>. Mueller's original replication materials are available through the AJPS Dataverse at <https://doi.org/10.7910/DVN/10VFQX>.
 
 # References {.unnumbered}
 
