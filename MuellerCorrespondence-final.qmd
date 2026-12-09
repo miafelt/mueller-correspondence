@@ -238,10 +238,7 @@ What protesters agree upon may matter for their success independently of how wel
 
 # Supplementary Material
 
-<!-- Replace the placeholder with the actual public repository URL before submission. -->
-The data and code required to reproduce the analyses and figures in this correspondence are available at **[INSERT YOUR PUBLIC REPOSITORY URL]**. Mueller's original replication materials are available through the AJPS Dataverse at <https://doi.org/10.7910/DVN/10VFQX>.
-
-I used ChatGPT (OpenAI) to assist with developing and debugging analysis code, discussing methodological alternatives, and drafting and revising the manuscript.
+The data and code required to reproduce the analyses and figures in this correspondence are available at <YOUR-ACTUAL-REPOSITORY-URL>. Mueller's original replication materials are available through the AJPS Dataverse at <https://doi.org/10.7910/DVN/10VFQX>.
 
 # References {.unnumbered}
 
