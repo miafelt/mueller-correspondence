@@ -1,0 +1,98 @@
+protestnum,description,country,year,e_migdppcln,v2x_polyarchy,concession_promised,concession_delivered,violence,intattention,size,lsa_1_all_para,word2vec_1_all_para
+1,Climate Change,Belgium,2009,10.52,0.89,0,0,0,0,3,0.220979199,0.870083027
+20,No to Austerity,Belgium,2010,10.54,0.89,0,0,0,0,3,0.170400266,0.866890458
+13,1st of May March,Belgium,2010,10.54,0.89,0,0,0,0,2,0.161420581,0.828129868
+4,March for Work,Belgium,2010,10.54,0.89,1,1,0,0,3,0.225653998,0.870222463
+37,Not in Our Name,Belgium,2011,10.55,0.891,1,1,0,0,3,0.17874435,0.86456623
+28,"No Government, Great Country",Belgium,2011,10.55,0.891,0,1,0,0,3,0.250541172,0.866855938
+42,Non-Profit Demonstration,Belgium,2011,10.55,0.891,0,0,0,0,3,0.265714988,0.89748177
+55,We have alternatives,Belgium,2011,10.55,0.891,0,0,0,1,2,0.170685694,0.861286483
+62,Fukushima never again,Belgium,2012,10.54,0.891,0,0,0,0,1,0.422879669,0.895008588
+104,National Manifestation,Belgium,2014,10.55,0.893,0,0,1,0,4,0.240341811,0.883493504
+76,Prague Pride,Czech Republic,2012,10.18,0.894,0,0,0,0,3,0.283045457,0.864948528
+80,Stop the Government,Czech Republic,2012,10.18,0.894,0,1,0,0,3,0.362955329,0.896024894
+84,Czech Communist Party May Day,Czech Republic,2013,10.18,0.858,0,0,0,0,1,0.207017069,0.844416378
+88,Prague Pride 2013,Czech Republic,2013,10.18,0.858,0,0,0,0,2,0.24642568,0.853138825
+83,The End of Godfathers,Czech Republic,2013,10.18,0.858,0,1,0,0,1,0.251520475,0.85896313
+92,Meeting of Workers’ party for social justice,Czech Republic,2013,10.18,0.858,1,1,0,0,1,0.270514157,0.824437969
+95,Demonstration against extreme-right march in Prague,Czech Republic,2013,10.18,0.858,0,0,1,0,1,0.169049118,0.84973038
+96,Great antiregime demonstration,Czech Republic,2013,10.18,0.858,0,0,1,0,1,0.178250073,0.811241897
+97,''Velvet'' feast 2013,Czech Republic,2013,10.18,0.858,0,0,0,0,1,0.214394326,0.835120648
+90,DIY carnival 2013,Czech Republic,2013,10.18,0.858,0,1,0,0,1,0.183210778,0.833713375
+86,In defense of academic and civil freedoms,Czech Republic,2013,10.18,0.858,0,0,0,0,1,0.280175509,0.868287658
+87,Veggie Parade 2013,Czech Republic,2013,10.18,0.858,0,0,0,0,1,0.343075499,0.877953049
+39,Euromayday,Italy,2011,10.47,0.859,0,0,0,0,2,0.218501271,0.848696253
+41,General Strike,Italy,2011,10.47,0.859,0,0,0,0,3,0.245014409,0.891762364
+40,May Day,Italy,2011,10.47,0.859,0,0,0,0,1,0.220614914,0.860075451
+53,Demonstration Perugia-Assisi,Italy,2011,10.47,0.859,0,0,0,0,2,0.238173844,0.858116437
+66,Gay Pride,Italy,2012,10.44,0.869,1,1,0,0,3,0.186320157,0.8527869
+79,Florence 10+10/Joining forces for another Europe,Italy,2012,10.44,0.869,0,0,0,0,2,0.146613125,0.831240096
+77,No Monti Day,Italy,2012,10.44,0.869,0,0,0,0,3,0.276927416,0.862923754
+82,No Mous,Italy,2013,10.41,0.865,1,1,0,1,2,0.136557696,0.814292123
+81,"Seeds of Justice. Flowers of shared responsibility, Semi di Giustizia. Fiori di Corresponsabilità",Italy,2013,10.41,0.865,0,0,0,0,3,0.130886436,0.835771482
+69,"Commemoration of 1968 Students Massacre, Conmemoración por la Matanza del 68",Mexico,2011,9.63,0.65,0,0,0,0,2,0.08003783,0.772305746
+70,"Labor Day, Día del Trabajo",Mexico,2012,9.66,0.648,1,0,0,0,2,0.149773586,0.79735089
+71,"Marcha Anti-Peña, Pre-electoral protest",Mexico,2012,9.66,0.648,0,0,0,0,3,0.11728419,0.80457101
+68,"LGBT Pride March, Marcha por el Orgullo y la Dignidad LGBTTTI",Mexico,2012,9.66,0.648,1,0,0,0,3,0.17324936,0.791829745
+78,"Asamblea AMLO, Post-electoral protest",Mexico,2012,9.66,0.648,1,0,0,0,2,0.123357571,0.804305704
+89,"March for the Defense of the National Oil Industry, Marcha por la Defensa del Petróleo",Mexico,2013,9.66,0.619,1,1,0,0,3,0.160498439,0.832499271
+91,"Teachers Camp, Campamento de la CNTE",Mexico,2013,9.66,0.619,0,0,0,0,4,0.297130774,0.905156464
+94,"March against Violence and Crime, Cadena Humana contra la Inseguridad y la Delincuencia",Mexico,2013,9.66,0.619,0,0,1,0,1,0.226426762,0.811168195
+2,Retirement demonstration,Netherlands,2009,10.67,0.87,0,0,0,0,1,0.184573569,0.82801305
+10,Climate demo,Netherlands,2009,10.67,0.87,1,0,0,0,1,0.168464688,0.826301565
+32,Culture demo Utrecht,Netherlands,2010,10.69,0.873,0,0,0,0,2,0.238228519,0.846575854
+31,Culture demo Amsterdam,Netherlands,2010,10.69,0.873,0,0,0,0,3,0.263461709,0.857451535
+12,Student demo 1,Netherlands,2010,10.69,0.873,0,0,0,0,2,0.269969982,0.865743104
+75,Occupy Netherlands,Netherlands,2011,10.71,0.87,0,0,1,1,2,0.144992804,0.809516459
+34,Student demo 2,Netherlands,2011,10.71,0.87,0,0,1,0,2,0.262706735,0.882812817
+47,Anti Nuclear demo,Netherlands,2011,10.71,0.87,0,1,0,1,2,0.469253046,0.905081974
+33,Together strong for public work,Netherlands,2011,10.71,0.87,0,1,0,0,2,0.188869119,0.851742011
+54,Stop budget cuts (care & welfare),Netherlands,2011,10.71,0.87,0,0,0,0,2,0.181450487,0.860445473
+49,Military demo,Netherlands,2011,10.71,0.87,1,0,0,0,3,0.175961486,0.831965719
+48,Stop racism and exclusion,Netherlands,2011,10.71,0.87,1,0,0,0,2,0.22083712,0.855402026
+74,Pink Saturday Parade Survey,Netherlands,2012,10.69,0.868,0,0,0,0,1,0.168067721,0.821154987
+93,Climate March,Poland,2013,10.02,0.89,0,0,0,1,2,0.227748458,0.827560948
+98,Equality Parade,Poland,2014,10.05,0.879,0,0,0,0,2,0.280941964,0.871567844
+7,"Against the Europe of Capital, Crisis and War",Spain,2010,10.37,0.897,0,1,0,0,1,0.251996826,0.875857571
+5,Demonstration Against Abortion,Spain,2010,10.37,0.897,0,0,0,NA,3,0.329791612,0.892523226
+18,Demonstration against the new labour law,Spain,2010,10.37,0.897,0,1,0,0,2,0.258963364,0.871645006
+22,Against Labor Law,Spain,2010,10.37,0.897,1,1,1,0,3,0.344835582,0.909608976
+17,Demonstration against language decree,Spain,2010,10.37,0.897,0,0,0,0,3,0.229178066,0.867323893
+19,"We are a nation, we decide",Spain,2010,10.37,0.897,0,0,0,0,4,0.172767958,0.833459332
+21,"1st May, Labour Day",Spain,2010,10.37,0.897,0,0,0,0,2,0.222707162,0.850777352
+16,Self-determination is democracy,Spain,2010,10.37,0.897,0,0,0,0,3,0.287982856,0.876624173
+52,"For employment, not capital reforms. Defend Our Rights",Spain,2011,10.36,0.897,1,1,0,0,2,0.275769846,0.869457493
+51,Real Democracy Now! We are not good in the hands of politicians and bankers!,Spain,2011,10.36,0.897,0,0,0,0,3,0.273882258,0.889212022
+50,Celebration May Day,Spain,2011,10.36,0.897,0,0,0,0,3,0.213179522,0.847355032
+3,Climate March,Sweden,2009,10.6,0.913,0,0,0,1,3,0.253555071,0.886616726
+29,Against racist politics,Sweden,2010,10.66,0.915,0,0,0,0,2,0.249293555,0.859572762
+38,"May 1 March, Social Democratic Party",Sweden,2010,10.66,0.915,0,0,0,0,2,0.173842473,0.865067456
+15,"May 1 March, Left Party",Sweden,2010,10.66,0.915,0,0,0,0,2,0.244469615,0.872724379
+45,May Day (Left Party),Sweden,2011,10.65,0.917,0,0,0,0,2,0.206833692,0.866933937
+46,May Day (SAP/LO),Sweden,2011,10.65,0.917,0,0,0,0,1,0.163471623,0.855554392
+43,Anti-nuclear demonstration,Sweden,2011,10.65,0.917,0,0,0,0,2,0.481589163,0.895990335
+67,Rainbow Parade (LGBTQ festival),Sweden,2012,10.64,0.919,0,0,0,0,2,0.191643136,0.847712453
+64,May Day (Left Party),Sweden,2012,10.64,0.919,0,0,0,0,2,0.227802331,0.867715681
+65,May Day (Social Democratic Party/LO),Sweden,2012,10.64,0.919,0,0,0,0,2,0.232665189,0.859967432
+102,Stockholm Pride,Sweden,2014,10.66,0.916,1,0,0,0,4,0.20725072,0.854261747
+6,World March of Women,Switzerland,2010,10.95,0.894,1,1,0,1,1,0.389090197,0.886542693
+14,May 1st Demonstration,Switzerland,2010,10.95,0.894,1,0,1,0,2,0.197765522,0.862842334
+60,May 1ste demonstration 2011,Switzerland,2011,10.98,0.895,0,0,0,0,1,0.168301854,0.828589664
+58,Gay Pride Geneva,Switzerland,2011,10.98,0.895,0,0,0,1,3,0.163188782,0.831920837
+59,Women demonstration Geneva,Switzerland,2011,10.98,0.895,0,0,0,0,1,0.283725627,0.865045225
+57,Anti Nuclear Manifestation,Switzerland,2011,10.98,0.895,0,0,0,0,3,0.399078241,0.895929254
+63,Anti-nuclear,Switzerland,2012,10.98,0.903,0,0,0,0,2,0.344145066,0.884332618
+72,Pride demonstration,Switzerland,2012,10.98,0.903,1,1,0,0,2,0.21715556,0.847859041
+8,National Climate March,United Kingdom,2009,10.45,0.875,0,0,0,1,3,0.328459586,0.904892895
+27,Second Student National Demo,United Kingdom,2010,10.46,0.872,0,0,1,0,3,0.276965731,0.877975893
+11,Take Back Parliament,United Kingdom,2010,10.46,0.872,1,1,0,0,1,0.345735925,0.899289632
+9,May Day Labour March,United Kingdom,2010,10.46,0.872,0,0,0,0,1,0.234561421,0.85977852
+26,National Climate March 2010,United Kingdom,2010,10.46,0.872,0,0,0,0,1,0.35523698,0.902993719
+23,No to Hate Crime Vigil,United Kingdom,2010,10.46,0.872,0,0,0,0,2,0.284743055,0.866042023
+25,Fund Our Future: Stop Education Cuts,United Kingdom,2010,10.46,0.872,0,0,1,0,3,0.253704821,0.889509893
+24,Unite Against Fascism National Demo,United Kingdom,2010,10.46,0.872,0,0,0,0,2,0.208528942,0.862563895
+36,"'TUC's March for the Alternative: Jobs, Growth, Justice",United Kingdom,2011,10.46,0.871,0,0,1,0,4,0.315221492,0.902202024
+56,Occupy London,United Kingdom,2011,10.46,0.871,0,0,0,1,1,0.176929879,0.827586136
+30,Million Women Rise,United Kingdom,2011,10.46,0.871,0,0,0,1,2,0.461139352,0.898746932
+73,London Pride Parade,United Kingdom,2012,10.47,0.873,0,0,0,0,3,0.194764834,0.850766781
+85,The Big If,United Kingdom,2013,10.48,0.87,1,1,0,1,3,0.21103474,0.849790278
